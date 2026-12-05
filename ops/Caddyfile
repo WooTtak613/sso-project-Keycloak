@@ -1,0 +1,55 @@
+{
+	admin off
+	auto_https off
+	servers {
+		max_header_size 32KB
+		timeouts {
+			read_header 10s
+			read_body 30s
+			idle 60s
+		}
+	}
+}
+:8088 {
+	bind 127.0.0.1 unix/{$PROJECTSSO_SOCKETS}/proxy.sock|0600
+	@invalid_path vars_regexp {http.request.orig_uri} `^[^?]*(%|\\|//|/\.{1,2}(/|\?|$))`
+	@login {
+		host {$PROJECTSSO_LOGIN_HOST}
+		path /resources/* /realms/projectsso/.well-known/openid-configuration /realms/projectsso/protocol/openid-connect/auth /realms/projectsso/protocol/openid-connect/certs /realms/projectsso/protocol/openid-connect/logout /realms/projectsso/protocol/openid-connect/logout/* /realms/projectsso/login-actions/authenticate /realms/projectsso/login-actions/first-broker-login /realms/projectsso/login-actions/post-broker-login /realms/projectsso/login-actions/required-action /realms/projectsso/login-actions/restart /realms/projectsso/broker/google/login /realms/projectsso/broker/google/endpoint /realms/projectsso/broker/after-first-broker-login
+	}
+	route {
+		@plain header X-Forwarded-Proto http
+		respond @plain 403
+		respond @invalid_path 404
+		handle @login {
+			header >Referrer-Policy no-referrer
+			header >Strict-Transport-Security max-age=31536000
+			request_body {
+				max_size 128KB
+			}
+			@unsupported {
+				not method GET HEAD POST
+			}
+			respond @unsupported 405
+			@nonform {
+				method POST
+				not header Content-Type application/x-www-form-urlencoded*
+			}
+			respond @nonform 415
+			reverse_proxy unix/{$PROJECTSSO_SOCKETS}/kc.sock {
+				header_up -Tracestate
+				header_up -Traceparent
+				header_up -Baggage
+				header_up -Forwarded
+				header_up -X-Forwarded-Prefix
+				header_up Host {$PROJECTSSO_LOGIN_HOST}
+				header_up X-Forwarded-Proto https
+				header_up X-Forwarded-Port 443
+				header_up X-Forwarded-Host {$PROJECTSSO_LOGIN_HOST}
+			}
+		}
+		handle {
+			respond 404
+		}
+	}
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="$lang">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  $handoff$document_tag<title>$title · IMPRESS Lab</title>
+  <link rel="stylesheet" href="/static/base.css"><script type="module" src="/static/ui.js"></script>
+</head>
+<body data-role="$role" data-visit="checking">
+<a class="skip" href="#main">[[skip]]</a>
+<header class="header $header_class" data-art="$art_mode">
+  $art
+  <div class="topbar"><div class="top-inner">
+    <a class="brand" id="site-home" href="$home/" lang="en"><b>IMPRESS</b> Lab</a>
+    <nav data-aria="menu" aria-label="[[!menu]]">
+      <a href="$home/"$nav_home>[[home]]</a><a href="$a/"$nav_a>[[navAnalyze]]</a><a href="$b/"$nav_b>[[navResults]]</a>
+      <a class="lab-link" href="https://sites.google.com/view/impresslab" target="_blank" rel="noopener noreferrer"><span class="wide">[[lab]]</span><span class="narrow">[[labShort]]</span> <span aria-hidden="true">↗</span><span class="sr"> [[newTab]]</span></a>
+    </nav>
+    <div class="account-tools">
+      <form class="languages" method="post" action="/language/en" data-aria="language" aria-label="[[!language]]">
+        <button type="submit" formaction="/language/en" data-language="en" aria-pressed="$en_selected" lang="en" aria-label="English"><span class="wide">English</span><span class="narrow">EN</span></button>
+        <span class="divider" aria-hidden="true">/</span>
+        <button type="submit" formaction="/language/ko" data-language="ko" aria-pressed="$ko_selected" lang="ko">한국어</button>
+      </form>
+      <span id="identity"></span>
+      <a class="user-action" id="login" hidden href="/login" data-aria="login" aria-label="[[!login]]"><span class="wide">[[login]]</span><span class="narrow">[[signInShort]]</span></a>
+      <button class="user-action" id="logout" hidden>[[logout]]</button>
+    </div>
+  </div></div>
+  $hero
+</header>
+<div id="visit-notice" class="content visit-notice">
+  <p role="status" id="visit-info">[[openingPage]]</p><button type="button" id="visit-retry" hidden>[[retryView]]</button>
+</div>
+<main id="main" tabindex="-1"><noscript><p>[[jsNeeded]]</p></noscript>$content</main>
+<footer class="lab-footer"><div class="footer-inner">
+  <div><span class="footer-brand" lang="en"><b>IMPRESS</b> Lab</span><p lang="en">Intelligent Multimedia PRocESSing Lab</p><p>[[projectLine]]</p></div>
+  <div class="footer-links">
+    <a class="footer-link" href="https://sites.google.com/view/impresslab" target="_blank" rel="noopener noreferrer">[[footerLab]] <span aria-hidden="true">↗</span><span class="sr"> [[newTab]]</span></a>
+    <a class="footer-link source-link" href="https://github.com/WooTtak613/sso-project-Keycloak" target="_blank" rel="noopener noreferrer">[[footerSource]] <span aria-hidden="true">↗</span><span class="sr"> [[newTab]]</span></a>
+  </div>
+</div><details class="model-details" id="model-info"><summary>[[modelSource]]</summary>
+  <p><b>DF Arena 1B V1</b> · Speech-Arena-2025 · <code>fb6ce85</code></p>
+  <p>[[modelUsage]]</p><p>[[modelLicense]]</p>
+  <p><a href="https://huggingface.co/Speech-Arena-2025/DF_Arena_1B_V_1/blob/fb6ce85de12c2c5a509d89114adaf827dd75f49f/README.md" target="_blank" rel="noopener noreferrer">[[modelCard]] ↗</a> ·
+  <a href="https://arxiv.org/abs/2603.06164" target="_blank" rel="noopener noreferrer">Kulkarni et al. (2026), RAPTOR ↗</a> ·
+  <a href="/static/DF-Arena-LICENSE.txt" target="_blank" rel="noopener noreferrer">[[licenseText]] ↗</a></p></details></footer>
+</body></html>

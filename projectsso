@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+project=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+bootstrap=${PROJECTSSO_PYTHON:-python3}
+runtime=$("$bootstrap" -B "$project/deployment.py" runtime)
+exec "$runtime/venv-secure/bin/python" -B "$project/ops/control.py" "$@"

@@ -1,0 +1,11 @@
+site.local.json
+/ops/operator.md
+artifacts/
+verification/
+artwork/
+static/lab/
+__pycache__/
+*.py[cod]
+.venv*/
+.env*
+*.zip

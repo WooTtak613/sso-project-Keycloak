@@ -1,0 +1,762 @@
+{
+  "skip": {
+    "en": "Skip to content",
+    "ko": "본문으로 이동"
+  },
+  "menu": {
+    "en": "Main navigation",
+    "ko": "주 메뉴"
+  },
+  "home": {
+    "en": "Home",
+    "ko": "홈"
+  },
+  "detect": {
+    "en": "Analyze a file",
+    "ko": "파일 분석"
+  },
+  "navResults": {
+    "en": "My results",
+    "ko": "내 결과"
+  },
+  "lab": {
+    "en": "Lab website",
+    "ko": "연구실 홈"
+  },
+  "newTab": {
+    "en": "(opens in a new tab)",
+    "ko": "(새 탭)"
+  },
+  "login": {
+    "en": "Sign in with Google",
+    "ko": "Google 계정으로 로그인"
+  },
+  "logout": {
+    "en": "Sign out",
+    "ko": "로그아웃"
+  },
+  "language": {
+    "en": "Language",
+    "ko": "언어"
+  },
+  "jsNeeded": {
+    "en": "Enable JavaScript to upload files, check your session and decrypt audio.",
+    "ko": "로그인 상태 확인, 업로드 및 복호화에는 자바스크립트가 필요합니다."
+  },
+  "services": {
+    "en": "Services",
+    "ko": "서비스"
+  },
+  "checking": {
+    "en": "Checking sign-in status…",
+    "ko": "로그인 상태 확인 중…"
+  },
+  "signedIn": {
+    "en": "You’re signed in. Choose a service below.",
+    "ko": "로그인되었습니다. 아래에서 서비스를 선택하세요."
+  },
+  "signedOut": {
+    "en": "Sign in with your Incheon National University Google account.",
+    "ko": "인천대 Google 계정으로 로그인하세요."
+  },
+  "serviceA": {
+    "en": "Service A",
+    "ko": "서비스 A"
+  },
+  "serviceB": {
+    "en": "Service B",
+    "ko": "서비스 B"
+  },
+  "results": {
+    "en": "My results",
+    "ko": "내 결과"
+  },
+  "aDesc": {
+    "en": "Check an audio or video file for signs of synthetic speech.",
+    "ko": "오디오나 영상에서 합성 음성의 흔적을 확인합니다."
+  },
+  "bDesc": {
+    "en": "View your scores. Use your private key to listen to saved audio.",
+    "ko": "점수를 확인하세요. 저장된 음성을 들으려면 개인 키가 필요합니다."
+  },
+  "guide": {
+    "en": "First time here?",
+    "ko": "처음 이용하시나요?"
+  },
+  "guide1": {
+    "en": "Sign in with your INU Google account.",
+    "ko": "인천대 Google 계정으로 로그인하세요."
+  },
+  "guideKey": {
+    "en": "Before your first upload, create a playback key in My results and save your private key file (.pem).",
+    "ko": "첫 파일을 올리기 전에 ‘내 결과’에서 재생 키를 만들고 개인 키 파일(.pem)을 보관하세요."
+  },
+  "guide3": {
+    "en": "Upload a file up to 10 minutes long (100 MB max). My results shows scores for up to the first 60 seconds.",
+    "ko": "10분 이하, 100 MB 이하인 파일을 올리세요. 처음 60초까지 분석한 점수는 ‘내 결과’에서 확인할 수 있습니다."
+  },
+  "uploadIntro": {
+    "en": "Upload audio or video. For video, only the first audio track is analyzed.",
+    "ko": "오디오나 영상을 올리세요. 영상은 첫 번째 음성 트랙만 분석합니다."
+  },
+  "fileLabel": {
+    "en": "File to analyze",
+    "ko": "분석할 파일"
+  },
+  "chooseFile": {
+    "en": "Choose file",
+    "ko": "파일 선택"
+  },
+  "noFile": {
+    "en": "No file selected",
+    "ko": "선택한 파일 없음"
+  },
+  "limits": {
+    "en": "Up to 100 MB · Up to 10 minutes · Analyzes up to the first 60 seconds",
+    "ko": "최대 100 MB · 최대 10분 · 처음 60초까지 분석"
+  },
+  "analyze": {
+    "en": "Analyze file",
+    "ko": "분석 요청"
+  },
+  "firstTime": {
+    "en": "First upload?",
+    "ko": "처음 이용하시나요?"
+  },
+  "setupLink": {
+    "en": "Set up your playback key in My results",
+    "ko": "내 결과에서 재생 키 설정"
+  },
+  "keyNote": {
+    "en": "Keep your private key file so you can listen on another device.",
+    "ko": "다른 기기에서도 음성을 들을 수 있도록 개인 키 파일을 보관하세요."
+  },
+  "resultIntro": {
+    "en": "Review your analysis scores and listen to saved audio.",
+    "ko": "탐지 점수를 확인하고 저장한 음성을 다시 들을 수 있습니다."
+  },
+  "recoveryTitle": {
+    "en": "Audio playback key",
+    "ko": "음성 재생 키"
+  },
+  "history": {
+    "en": "Analysis history",
+    "ko": "분석 기록"
+  },
+  "refresh": {
+    "en": "Refresh",
+    "ko": "새로고침"
+  },
+  "retention": {
+    "en": "We keep up to five completed results, starting with your most recently submitted files.",
+    "ko": "분석이 끝난 파일 중 최근에 올린 파일의 결과를 최대 5개까지 보관합니다."
+  },
+  "resultRegion": {
+    "en": "Analysis results",
+    "ko": "분석 결과"
+  },
+  "interpret": {
+    "en": "Each score describes the audio analyzed. It does not give the probability that the whole file is synthetic.",
+    "ko": "점수는 분석한 구간에 대한 모델의 추정치입니다. 파일 전체가 합성일 확률을 뜻하지 않습니다."
+  },
+  "makeKey": {
+    "en": "Create a playback key",
+    "ko": "재생 키 만들기"
+  },
+  "storeCode": {
+    "en": "Keep this key somewhere safe. If you lose both the key and access to this browser, you cannot recover your audio.",
+    "ko": "복구 키를 안전하게 보관하세요. 복구 키와 이 브라우저의 키를 모두 잃으면 저장한 음성을 복구할 수 없습니다."
+  },
+  "savedCode": {
+    "en": "I saved my recovery key",
+    "ko": "복구 키를 저장했습니다"
+  },
+  "keySetupDone": {
+    "en": "Playback key registered.",
+    "ko": "재생 키를 등록했습니다."
+  },
+  "recoveryInput": {
+    "en": "Recovery key",
+    "ko": "복구 키"
+  },
+  "needRecovery": {
+    "en": "Use your saved key to play audio in this browser. Without it, you can still read your scores.",
+    "ko": "이 브라우저에서 음성을 재생하려면 보관한 키를 입력하세요. 키 없이도 점수는 확인할 수 있습니다."
+  },
+  "recover": {
+    "en": "Restore key",
+    "ko": "키 복구"
+  },
+  "wrongKey": {
+    "en": "This key does not match. Check the file or code and try again.",
+    "ko": "키가 일치하지 않습니다. 파일이나 코드를 확인한 뒤 다시 시도하세요."
+  },
+  "restored": {
+    "en": "Key restored",
+    "ko": "키 복구 완료"
+  },
+  "keyReady": {
+    "en": "Audio is unlocked in this tab.",
+    "ko": "이 탭에서 음성을 재생할 수 있습니다."
+  },
+  "openAudio": {
+    "en": "Open audio",
+    "ko": "음성 열기"
+  },
+  "saveAudio": {
+    "en": "Save FLAC",
+    "ko": "FLAC 저장"
+  },
+  "playPeak": {
+    "en": "Play the segment with the highest synthetic speech score",
+    "ko": "합성 음성 점수가 가장 높은 구간 재생"
+  },
+  "uploading": {
+    "en": "Uploading",
+    "ko": "업로드 중"
+  },
+  "queued": {
+    "en": "Queued",
+    "ko": "대기 중"
+  },
+  "processing": {
+    "en": "Scanning and analyzing",
+    "ko": "검사·분석 중"
+  },
+  "done": {
+    "en": "Analysis complete",
+    "ko": "분석 완료"
+  },
+  "failed": {
+    "en": "Failed",
+    "ko": "실패"
+  },
+  "empty": {
+    "en": "No saved results yet.",
+    "ko": "저장된 결과가 없습니다."
+  },
+  "spoof": {
+    "en": "Possibly synthetic",
+    "ko": "합성 의심"
+  },
+  "bonafide": {
+    "en": "Likely genuine",
+    "ko": "실제 음성 추정"
+  },
+  "scoresMean": {
+    "en": "Prediction for analyzed segments · {label} · Mean synthetic score {spoof}% · Mean genuine score {genuine}%",
+    "ko": "분석 범위 판정 {label} · 구간 평균 합성 점수 {spoof}% · 구간 평균 실제 음성 점수 {genuine}%"
+  },
+  "scores": {
+    "en": "Prediction for the analyzed segment · {label} · Synthetic score {spoof}% · Genuine score {genuine}%",
+    "ko": "분석 범위 판정 {label} · 합성 점수 {spoof}% · 실제 음성 점수 {genuine}%"
+  },
+  "duration": {
+    "en": "Full duration {duration} s · Analyzed 0–{end} s",
+    "ko": "전체 {duration}초 · 분석 구간 0~{end}초"
+  },
+  "durationShort": {
+    "en": "Full duration {duration} s · Analyzed 0–{end} s (short input repeated for analysis)",
+    "ko": "전체 {duration}초 · 분석 구간 0~{end}초 (짧은 입력을 반복하여 분석)"
+  },
+  "peak": {
+    "en": "Highest synthetic score among {count} segments · {start}–{end} s · {score}%",
+    "ko": "{count}개 구간 중 합성 점수 최고 구간 {start}~{end}초 · {score}%"
+  },
+  "saveReport": {
+    "en": "Save signed report",
+    "ko": "서명 보고서 저장"
+  },
+  "delete": {
+    "en": "Delete",
+    "ko": "삭제"
+  },
+  "confirmDelete": {
+    "en": "Delete this result (score, report, and any saved audio)? This cannot be undone.",
+    "ko": "이 결과(점수, 보고서, 저장된 음성)를 삭제할까요? 되돌릴 수 없습니다."
+  },
+  "progress": {
+    "en": "Uploaded {n}%",
+    "ko": "전송 {n}%"
+  },
+  "accepted": {
+    "en": "File received. Check My results for its status.",
+    "ko": "접수했습니다. 내 결과에서 진행 상황을 확인하세요."
+  },
+  "fileSize": {
+    "en": "Choose a file between 1 byte and 100 MB.",
+    "ko": "파일은 1바이트 이상, 최대 100 MB입니다."
+  },
+  "requestFailed": {
+    "en": "Request failed. Please try again.",
+    "ko": "요청에 실패했습니다. 다시 시도하세요."
+  },
+  "networkError": {
+    "en": "Could not reach the service. Please try again.",
+    "ko": "서비스에 연결할 수 없습니다. 다시 시도하세요."
+  },
+  "badLanguage": {
+    "en": "Choose English or Korean.",
+    "ko": "영어 또는 한국어를 선택하세요."
+  },
+  "badHost": {
+    "en": "Check the service address.",
+    "ko": "서비스 주소를 확인하세요."
+  },
+  "authRequired": {
+    "en": "Please sign in.",
+    "ko": "로그인이 필요합니다."
+  },
+  "badOrigin": {
+    "en": "Could not verify the request origin. Refresh the page and try again.",
+    "ko": "요청 출처를 확인할 수 없습니다. 페이지를 새로고침한 뒤 다시 시도하세요."
+  },
+  "loginLater": {
+    "en": "Please wait before signing in again.",
+    "ko": "잠시 후 다시 로그인하세요."
+  },
+  "loginBusy": {
+    "en": "Too many sign-in requests. Try again shortly.",
+    "ko": "로그인 요청이 많습니다. 잠시 후 다시 시도하세요."
+  },
+  "loginMismatch": {
+    "en": "This sign-in request does not match. Start signing in again.",
+    "ko": "로그인 요청이 일치하지 않습니다. 처음부터 다시 로그인하세요."
+  },
+  "loginExpired": {
+    "en": "Sign-in was cancelled or expired. Please sign in again.",
+    "ko": "로그인이 취소되었거나 만료되었습니다. 다시 로그인하세요."
+  },
+  "badAuth": {
+    "en": "Could not verify the sign-in response. Please sign in again.",
+    "ko": "로그인 인증 응답을 확인할 수 없습니다. 다시 로그인하세요."
+  },
+  "schoolOnly": {
+    "en": "Use an Incheon National University Google account.",
+    "ko": "인천대 Google 계정이 필요합니다."
+  },
+  "ended": {
+    "en": "This session has ended. Please sign in again.",
+    "ko": "로그인이 종료되었습니다. 다시 로그인하세요."
+  },
+  "bodyLimit": {
+    "en": "The request exceeds the size limit.",
+    "ko": "요청 크기가 한도를 넘었습니다."
+  },
+  "timeout": {
+    "en": "The request timed out. Please try again.",
+    "ko": "요청 시간이 초과되었습니다. 다시 시도하세요."
+  },
+  "badRequest": {
+    "en": "The request is invalid.",
+    "ko": "잘못된 요청입니다."
+  },
+  "notFound": {
+    "en": "Result not found.",
+    "ko": "결과를 찾을 수 없습니다."
+  },
+  "badFilename": {
+    "en": "Check the file name and format.",
+    "ko": "파일 이름 또는 형식을 확인하세요."
+  },
+  "maxFile": {
+    "en": "The maximum file size is 100 MB.",
+    "ko": "파일은 최대 100 MB입니다."
+  },
+  "keyFirst": {
+    "en": "Set up your playback key in My results first.",
+    "ko": "내 결과에서 먼저 재생 키를 설정하세요."
+  },
+  "busy": {
+    "en": "There are already jobs in progress. Please try again shortly.",
+    "ko": "진행 중인 작업이 있습니다. 잠시 후 다시 시도하세요."
+  },
+  "diskFull": {
+    "en": "Not enough server storage is available. Please try again later.",
+    "ko": "서비스 저장 공간이 부족합니다. 잠시 후 다시 시도하세요."
+  },
+  "uploadState": {
+    "en": "Check the upload status and try again.",
+    "ko": "업로드 상태를 확인한 뒤 다시 시도하세요."
+  },
+  "chunkSize": {
+    "en": "Uploaded data size did not match. Please upload the file again.",
+    "ko": "업로드 데이터 크기가 일치하지 않습니다. 파일을 다시 업로드하세요."
+  },
+  "chunkMismatch": {
+    "en": "Uploaded data differed from what was already received. Please upload the file again.",
+    "ko": "전송한 업로드 데이터가 앞서 받은 내용과 다릅니다. 파일을 다시 업로드하세요."
+  },
+  "unfinished": {
+    "en": "The upload is incomplete. Please upload the file again.",
+    "ko": "업로드가 완료되지 않았습니다. 파일을 다시 업로드하세요."
+  },
+  "badKey": {
+    "en": "The key format is invalid.",
+    "ko": "키 형식이 잘못되었습니다."
+  },
+  "keyExists": {
+    "en": "A playback key is already registered. Refresh the page.",
+    "ko": "재생 키가 이미 등록되어 있습니다. 페이지를 새로고침하세요."
+  },
+  "inProgress": {
+    "en": "This job is still in progress. Try again after it finishes.",
+    "ko": "작업이 아직 진행 중입니다. 완료된 후 다시 시도하세요."
+  },
+  "rateLimit": {
+    "en": "You can start up to six analyses in 10 minutes. Try again in {wait} seconds.",
+    "ko": "10분에 새 분석을 최대 6건 요청할 수 있습니다. {wait}초 후 다시 시도하세요.",
+    "one": {
+      "arg": "wait",
+      "en": "You can start up to six analyses in 10 minutes. Try again in {wait} second."
+    }
+  },
+  "keyMismatch": {
+    "en": "The key or recovery code does not match. Check it and try again.",
+    "ko": "키 또는 복구 코드가 일치하지 않습니다. 확인한 뒤 다시 시도하세요."
+  },
+  "badSignature": {
+    "en": "Could not verify the report signature. Refresh and try again.",
+    "ko": "보고서 서명을 검증할 수 없습니다. 새로고침 후 다시 시도하세요."
+  },
+  "badMetadata": {
+    "en": "The report does not match this result.",
+    "ko": "보고서 정보가 이 결과와 일치하지 않습니다."
+  },
+  "badOwner": {
+    "en": "The report belongs to a different account.",
+    "ko": "보고서 소유자가 다릅니다."
+  },
+  "badCipher": {
+    "en": "The encrypted audio failed its integrity check. Refresh and try again.",
+    "ko": "암호화된 음성의 무결성을 검증할 수 없습니다. 새로고침 후 다시 시도하세요."
+  },
+  "badAudio": {
+    "en": "The audio failed its integrity check. Refresh and try again.",
+    "ko": "음성의 무결성을 검증할 수 없습니다. 새로고침 후 다시 시도하세요."
+  },
+  "badScanUpdate": {
+    "en": "The server malware scanner needs an update. Please try again later.",
+    "ko": "서버 백신 업데이트가 필요합니다. 잠시 후 다시 시도하세요."
+  },
+  "badDefinitions": {
+    "en": "Server malware scanner definitions are unavailable. Please try again later.",
+    "ko": "서버 백신 정의 파일이 준비되지 않았습니다. 잠시 후 다시 시도하세요."
+  },
+  "rejectedFile": {
+    "en": "The file was rejected by the malware scanner or exceeded scan limits.",
+    "ko": "백신 검사에서 거부되었거나 검사 제한을 넘은 파일입니다."
+  },
+  "scanFailed": {
+    "en": "The malware scan could not be completed. Please try again.",
+    "ko": "백신 검사를 완료할 수 없습니다. 다시 시도하세요."
+  },
+  "decode": {
+    "en": "The media could not be read safely or exceeded the processing limit.",
+    "ko": "미디어를 안전하게 읽을 수 없거나 처리 한도를 넘었습니다."
+  },
+  "mismatch": {
+    "en": "File contents do not match the extension.",
+    "ko": "파일 내용과 확장자가 일치하지 않습니다."
+  },
+  "track": {
+    "en": "No supported audio track was found.",
+    "ko": "지원되는 음성 트랙이 없습니다."
+  },
+  "unknownLength": {
+    "en": "Could not determine the media duration.",
+    "ko": "미디어 전체 길이를 확인할 수 없습니다."
+  },
+  "tooLong": {
+    "en": "Media duration is limited to 10 minutes.",
+    "ko": "미디어 길이는 최대 10분입니다."
+  },
+  "badDuration": {
+    "en": "The audio is empty or exceeds 10 minutes.",
+    "ko": "음성이 비어 있거나 10분을 초과합니다."
+  },
+  "modelError": {
+    "en": "The model returned an invalid result. Please try again.",
+    "ko": "모델이 유효하지 않은 결과를 반환했습니다. 다시 시도하세요."
+  },
+  "noAudio": {
+    "en": "No audio is available for analysis.",
+    "ko": "분석할 음성이 없습니다."
+  },
+  "restart": {
+    "en": "The service restarted. Please upload the file again.",
+    "ko": "서비스가 재시작되어 다시 업로드해야 합니다."
+  },
+  "sizeMismatch": {
+    "en": "The received file size does not match. Please upload the file again.",
+    "ko": "수신된 파일 크기가 일치하지 않습니다. 파일을 다시 업로드하세요."
+  },
+  "analysisFailed": {
+    "en": "The scan or analysis could not be completed. Please try again.",
+    "ko": "검사 또는 분석을 완료할 수 없습니다. 다시 시도하세요."
+  },
+  "tagline": {
+    "en": "Speech authenticity analysis",
+    "ko": "음성 딥페이크 탐지"
+  },
+  "projectLine": {
+    "en": "Cryptography and Authentication course project · Department of Computer Science and Engineering, Incheon National University",
+    "ko": "인천대학교 컴퓨터공학부 · 암호와인증 수업 프로젝트"
+  },
+  "footerSource": {
+    "en": "Source code on GitHub",
+    "ko": "GitHub 소스 코드"
+  },
+  "footerLab": {
+    "en": "IMPRESS Lab website",
+    "ko": "IMPRESS Lab 홈페이지"
+  },
+  "projectTitle": {
+    "en": "Audio Deepfake Detection",
+    "ko": "음성 딥페이크 탐지"
+  },
+  "affiliation": {
+    "en": "IMPRESS Lab · Incheon National University",
+    "ko": "IMPRESS Lab · 인천대학교"
+  },
+  "navAnalyze": {
+    "en": "Analyze",
+    "ko": "파일 분석"
+  },
+  "signInShort": {
+    "en": "Sign in",
+    "ko": "로그인"
+  },
+  "formats": {
+    "en": "Formats: WAV, MP3, FLAC, M4A, OGG, MP4, MOV, WebM, MKV",
+    "ko": "지원 형식: WAV, MP3, FLAC, M4A, OGG, MP4, MOV, WebM, MKV"
+  },
+  "scoreContext": {
+    "en": "Model score for this segment",
+    "ko": "분석 구간의 모델 점수"
+  },
+  "scoreMeanContext": {
+    "en": "Mean model score across analyzed segments",
+    "ko": "분석 구간의 평균 모델 점수"
+  },
+  "syntheticScore": {
+    "en": "Synthetic",
+    "ko": "합성 음성"
+  },
+  "genuineScore": {
+    "en": "Genuine",
+    "ko": "실제 음성"
+  },
+  "modelReading": {
+    "en": "Model assessment: {label}",
+    "ko": "모델 판정: {label}"
+  },
+  "refreshHint": {
+    "en": "Select Refresh to check the latest status.",
+    "ko": "진행 상황은 새로고침으로 확인하세요."
+  },
+  "labShort": {
+    "en": "Lab",
+    "ko": "연구실"
+  },
+  "peakSingle": {
+    "en": "Only analyzed segment · {start}–{end} s · Synthetic score {score}%",
+    "ko": "단일 분석 구간 {start}~{end}초 · 합성 점수 {score}%"
+  },
+  "gateTitle": {
+    "en": "Sign in to continue",
+    "ko": "로그인이 필요합니다"
+  },
+  "gateInfo": {
+    "en": "Choose your university Google account to open this service.",
+    "ko": "인천대 Google 계정을 선택하면 서비스를 열 수 있습니다."
+  },
+  "returnTab": {
+    "en": "You can return to the tab where you started.",
+    "ko": "작업을 시작한 탭으로 돌아가세요."
+  },
+  "popupBlocked": {
+    "en": "Allow pop-ups for this site, then try signing in again.",
+    "ko": "이 사이트의 팝업을 허용한 뒤 다시 로그인해 주세요."
+  },
+  "selectAccount": {
+    "en": "Choose your INU account in the sign-in window.",
+    "ko": "로그인 창에서 인천대 계정을 선택하세요."
+  },
+  "reauthExpired": {
+    "en": "Account confirmation expired. Please try again.",
+    "ko": "계정 확인이 만료되었습니다. 다시 진행하세요."
+  },
+  "modelSource": {
+    "en": "About the detection model",
+    "ko": "탐지 모델과 출처"
+  },
+  "modelUsage": {
+    "en": "We convert audio to 16 kHz mono and score overlapping segments from up to the first 60 seconds. We report their average.",
+    "ko": "음성을 16 kHz 모노로 변환한 뒤, 처음 60초까지 겹치는 구간으로 나눠 분석합니다. 화면에는 구간 점수의 평균을 표시합니다."
+  },
+  "modelLicense": {
+    "en": "For teaching and non-commercial research. The original weights are unchanged. This site adds segmentation and score averaging.",
+    "ko": "교육·비상업 연구용입니다. 원본 가중치를 그대로 사용하며 이 사이트에서 구간 분할과 점수 평균을 적용합니다."
+  },
+  "modelCard": {
+    "en": "Official model card",
+    "ko": "공식 모델 설명"
+  },
+  "licenseText": {
+    "en": "Full license",
+    "ko": "라이선스 전문"
+  },
+  "keyNeededOnPlay": {
+    "en": "You can read scores and download reports now. Your private key is needed only to play or save audio.",
+    "ko": "지금 점수를 확인하고 보고서를 내려받을 수 있습니다. 음성을 재생하거나 저장할 때만 개인 키가 필요합니다."
+  },
+  "registerSaved": {
+    "en": "Register this key",
+    "ko": "이 키 등록"
+  },
+  "privateWarning": {
+    "en": "Keep your private key file (.pem) somewhere safe. Anyone with both the key and the encrypted audio can listen. The server cannot recover a lost private key.",
+    "ko": "개인 키 파일(.pem)을 안전한 곳에 보관하세요. 이 파일과 암호화된 음성을 모두 가진 사람은 음성을 들을 수 있습니다. 서버에서는 잃어버린 개인 키를 복구할 수 없습니다."
+  },
+  "downloadPrivate": {
+    "en": "Download private key (.pem)",
+    "ko": "개인 키 파일 저장 (.pem)"
+  },
+  "showKeyText": {
+    "en": "View key as text",
+    "ko": "키를 텍스트로 보기"
+  },
+  "verifySaved": {
+    "en": "Select the file you saved or paste its contents to confirm you have a usable copy.",
+    "ko": "저장한 파일을 선택하거나 내용을 붙여넣어 키가 제대로 보관됐는지 확인하세요."
+  },
+  "pastePrivate": {
+    "en": "Paste private key text",
+    "ko": "개인 키 텍스트 붙여넣기"
+  },
+  "choosePrivate": {
+    "en": "Or select a private key file (.pem)",
+    "ko": "또는 개인 키 파일(.pem) 선택"
+  },
+  "rememberKey": {
+    "en": "Remember this key in this browser",
+    "ko": "이 브라우저에 키 저장"
+  },
+  "cancelAction": {
+    "en": "Cancel",
+    "ko": "취소"
+  },
+  "existingDeviceDecision": {
+    "en": "This browser has a playback key from the previous version. Keep it here or use it in this tab only.",
+    "ko": "이 브라우저에 이전 버전의 재생 키가 있습니다. 여기에 계속 보관할지 이 탭에서만 사용할지 선택하세요."
+  },
+  "keepDevice": {
+    "en": "Keep in this browser",
+    "ko": "이 브라우저에 계속 보관"
+  },
+  "useOnce": {
+    "en": "Use in this tab only",
+    "ko": "이 탭에서만 사용"
+  },
+  "removeDeviceWarn": {
+    "en": "Remove the key saved in this browser? First make sure you have your private key file (.pem) or your original recovery code.",
+    "ko": "이 브라우저에 저장한 키를 지울까요? 개인 키 파일(.pem)이나 기존 복구 코드가 따로 있는지 먼저 확인하세요."
+  },
+  "migrateKey": {
+    "en": "Have an old recovery code?",
+    "ko": "예전 복구 코드가 있나요?"
+  },
+  "legacyHelp": {
+    "en": "Use the old recovery code once to export your private key (.pem). After you verify the file, the old encrypted key backup on the server is removed. Your audio and reports stay intact.",
+    "ko": "예전 복구 코드를 한 번 사용해 개인 키 파일(.pem)을 내보냅니다. 파일을 확인하면 서버의 암호화된 이전 키 사본은 삭제되며 기존 음성과 보고서는 유지됩니다."
+  },
+  "oldCode": {
+    "en": "Original recovery code",
+    "ko": "기존 복구 코드"
+  },
+  "exportLegacy": {
+    "en": "Export private key",
+    "ko": "개인 키 내보내기"
+  },
+  "legacyDone": {
+    "en": "Key migrated. Your saved recordings are unchanged.",
+    "ko": "키 이전을 마쳤습니다. 기존 음성은 그대로입니다."
+  },
+  "confirmMigration": {
+    "en": "Finish migration",
+    "ko": "키 이전 완료"
+  },
+  "manageKey": {
+    "en": "Manage playback key",
+    "ko": "재생 키 관리"
+  },
+  "forgetDevice": {
+    "en": "Remove key from this browser",
+    "ko": "이 브라우저에 저장한 키 삭제"
+  },
+  "resetExplain": {
+    "en": "If you lose your private key, confirm your identity with the same Google account to replace it. Replacing it permanently deletes your saved audio. You keep your scores and reports.",
+    "ko": "개인 키를 잃어버리면 같은 Google 계정으로 본인 확인을 거쳐 키를 교체할 수 있습니다. 교체하면 저장된 음성은 영구 삭제됩니다. 점수와 보고서는 남습니다."
+  },
+  "resetKey": {
+    "en": "Replace a lost key",
+    "ko": "분실한 키 교체"
+  },
+  "rotateCount": {
+    "en": "This will permanently delete {n} saved recordings. Your scores and reports will remain.",
+    "ko": "저장된 음성 {n}개가 영구 삭제됩니다. 점수와 보고서는 남습니다.",
+    "one": {
+      "arg": "n",
+      "en": "This will permanently delete {n} saved recording. Your scores and reports will remain."
+    }
+  },
+  "confirmRotate": {
+    "en": "Permanently delete {n} saved recordings and replace your key? This cannot be undone.",
+    "ko": "저장된 음성 {n}개를 영구 삭제하고 키를 교체할까요? 되돌릴 수 없습니다.",
+    "one": {
+      "arg": "n",
+      "en": "Permanently delete {n} saved recording and replace your key? This cannot be undone."
+    }
+  },
+  "rotateSaved": {
+    "en": "Replace key and delete old audio",
+    "ko": "키 교체 및 기존 음성 삭제"
+  },
+  "resetDone": {
+    "en": "Key replaced. Your scores and reports are still available.",
+    "ko": "키를 교체했습니다. 기존 점수와 보고서는 그대로 볼 수 있습니다."
+  },
+  "unlockAudio": {
+    "en": "Unlock audio",
+    "ko": "음성 잠금 해제"
+  },
+  "needPrivate": {
+    "en": "Select your private key file (.pem) or paste its text here to unlock this audio. The key stays in your browser.",
+    "ko": "이 음성을 열려면 개인 키 파일(.pem)을 선택하거나 내용을 붙여넣으세요. 개인 키는 브라우저 안에서만 사용합니다."
+  },
+  "removedAudio": {
+    "en": "Audio removed when the key was replaced. The original scores and report are available.",
+    "ko": "키 교체로 음성이 삭제됐습니다. 기존 점수와 보고서는 볼 수 있습니다."
+  },
+  "keyChanged": {
+    "en": "The playback key or the number of saved recordings has changed. Check the details and try again.",
+    "ko": "재생 키나 저장된 음성 수가 바뀌었습니다. 현재 내용을 확인한 뒤 다시 시도하세요."
+  },
+  "loginEnded": {
+    "en": "Sign-in didn’t finish. Please try again.",
+    "ko": "로그인을 마치지 못했습니다. 다시 시도해 주세요."
+  },
+  "openingPage": {
+    "en": "Opening page…",
+    "ko": "페이지를 여는 중…"
+  },
+  "visitUnavailable": {
+    "en": "We couldn’t check your session. Please try again.",
+    "ko": "로그인 상태를 확인하지 못했습니다. 다시 시도해 주세요."
+  },
+  "retryView": {
+    "en": "Try again",
+    "ko": "다시 시도"
+  }
+}
